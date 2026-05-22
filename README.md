@@ -5,7 +5,6 @@ A modern, production-ready web-based attendance tracking system with photo verif
 ## 🎯 Features
 
 ### Core Functionality
-- ✅ **Photo-Based Attendance**: Time In/Out with selfie verification
 - ✅ **Real-time Tracking**: Live timestamp recording
 - ✅ **Attendance Dashboard**: View history and statistics
 - ✅ **Admin Panel**: Comprehensive attendance management
@@ -102,20 +101,6 @@ RCW ATTENDANCE/
 
 ---
 
-## 🔐 Demo Login Credentials
-
-### Admin Access
-- **Email**: upri.rcw@up.edu.ph or gngarcia2@up.edu.ph
-- **Password**: admin123
-- **Access**: Full admin dashboard with all analytics
-
-### Intern Access
-- **Email**: Any email ending in @rcw.edu (e.g., john.doe@rcw.edu)
-- **Password**: Any password 6+ characters
-- **Access**: Time In/Out, view personal dashboard
-
----
-
 ## 🎬 How to Use
 
 ### For Interns
@@ -185,7 +170,7 @@ See [NETLIFY_DEPLOYMENT.md](NETLIFY_DEPLOYMENT.md)
 
 ## 🔒 Security Features
 
-✅ Photo-based verification
+
 ✅ Duplicate time-in prevention
 ✅ Automatic late detection
 ✅ HTTPS encryption (automatic on Netlify)
